@@ -1,0 +1,17 @@
+{
+    "name": "virijp/modulo10",
+    "type": "proyect",
+    "autoload": {
+        "psr-4": {
+            "Virijp\\Modulo10\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Viridiana JIimenez Pineda"
+        }
+    ],
+    "require": {
+        "psy/psysh": "^0.12.24"
+    }
+}
